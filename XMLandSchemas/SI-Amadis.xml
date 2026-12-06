@@ -418,6 +418,10 @@
                   <persName>Albadán</persName>
                   <note resp="#cro">A giant who takes Galaor to his castle and trains him in arms.</note>
                </person>
+               <person xml:id="Galpano">
+                  <persName>Galpano</persName>
+                  <note resp="#cro">A knight who owns the castle that Amadís approaches near the end of Chapter V. He is described as exceptionally strong and feared throughout the region. He forces passing women to become his lovers and other things of that brutal nature.</note>
+               </person>
             </listPerson>
          </div>
          <div type="fictional_places">

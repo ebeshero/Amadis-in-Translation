@@ -28,290 +28,707 @@
          <div type="chapter" xml:id="S6">
             <head>Chapter 6. <locus from="52" to="59"/>
             </head>
-            <p> 
-<!--PAGE 52-->
+            <p>
+               <!--PAGE 52-->
                <s>
                   <anchor ana="start" type="add"/>Then<anchor ana="end"/>
-                  <anchor ana="start" corresp="#M5_p1_c1"/>the Child of the Sea gave his shield and helmet to <persName ref="#Gandalin">Gandalin</persName>,<anchor ana="end"/>
-                  <anchor ana="start" corresp="#M5_p1_c2"/>and proceeded<anchor ana="end"/>.
-               </s>
+                  <anchor ana="start" corresp="#M5_p1_c1"/>the Child of the Sea gave his shield and
+                  helmet to <persName ref="#Gandalin">Gandalin</persName>,<anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c2"/>and proceeded<anchor ana="end"/>. </s>
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c3"/>They had not ridden far, when they saw a Damsel coming on her palfrey, and she had in her hand a lance with its belt,<anchor ana="end"/>
-                  <anchor ana="start" corresp="#M5_p1_c4"/>and presently another Damsel<anchor ana="end"/>
-                  <anchor ana="start" corresp="#M5_p1_c5"/>who came by a different path,<anchor ana="end"/>
-                  <anchor ana="start" corresp="#M5_p1_c6"/>joined her, and they both came on communing together<anchor ana="end"/>.
-               </s>
+                  <anchor ana="start" corresp="#M5_p1_c3"/>They had not ridden far, when they saw a
+                  Damsel coming on her palfrey, and she had in her hand a lance with its
+                     belt,<anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c4"/>and presently another Damsel<anchor
+                     ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c5"/>who came by a different path,<anchor
+                     ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c6"/>joined her, and they both came on
+                  communing together<anchor ana="end"/>. </s>
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c7"/>When they reached him, she with the weapon said,<anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c7"/>When they reached him, she with the
+                  weapon said,<anchor ana="end"/>
                   <milestone unit="said" ana="start" resp="#Urganda"/>
-                  <anchor ana="start" corresp="#M5_p1_c8"/>Take this lance, Sir, and I tell you that within three days it will stand ye in good stead, as therewith ye shall deliver from death the house whence ye are descended.<anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c8"/>Take this lance, Sir, and I tell you that
+                  within three days it will stand ye in good stead, as therewith ye shall deliver
+                  from death the house whence ye are descended.<anchor ana="end"/>
                </s>
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c9"/>He, wondering at her words,<anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c9"/>He, wondering at her words,<anchor
+                     ana="end"/>
                   <anchor ana="start" corresp="#M5_p1_c10"/>replied,<anchor ana="end"/>
                   <milestone unit="said" ana="start" resp="#Amadis"/>
-                  <anchor ana="start" corresp="#M5_p1_c11"/>How, Damsel, can a house live or die?<anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c11"/>How, Damsel, can a house live or
+                     die?<anchor ana="end"/>
                   <milestone unit="said" ana="end"/>
                </s>
-               
                <s>
                   <milestone unit="said" ana="start" resp="#Urganda"/>
-                  <anchor ana="start" corresp="#M5_p1_c12"/>She answered, So it will be; and this lance I give you for some services which from you I expect;<anchor ana="end"/>
-                  <anchor ana="start" corresp="#M5_p1_c13"/>the first whereof shall be when you shall do an honour to one of your friends, whereby he shall be put into the worst danger that any Knight hath been these ten years space<anchor ana="end"/>.
-                  <milestone unit="said" ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c12"/>She answered, So it will be; and this
+                  lance I give you for some services which from you I expect;<anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c13"/>the first whereof shall be when you
+                  shall do an honour to one of your friends, whereby he shall be put into the worst
+                  danger that any Knight hath been these ten years space<anchor ana="end"/>.
+                     <milestone unit="said" ana="end"/>
                </s>
-               
                <s>
                   <milestone unit="said" ana="start" resp="#Amadis"/>
                   <anchor ana="start" corresp="#M5_p1_c14"/>Damsel, said he,<anchor ana="end"/>
-                  <anchor ana="start" corresp="#M5_p1_c15"/>such honour, if God please, I will not do my friend<anchor ana="end"/>.
-                  <milestone unit="said" ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c15"/>such honour, if God please, I will not
+                  do my friend<anchor ana="end"/>. <milestone unit="said" ana="end"/>
                </s>
-               
                <s>
                   <milestone unit="said" ana="start" resp="#Urganda"/>
-                  <anchor ana="start" corresp="#M5_p1_c16"/>She answered, So it will be,<anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c16"/>She answered, So it will be,<anchor
+                     ana="end"/>
                   <milestone unit="said" ana="end"/>
-                  <anchor ana="start" corresp="#M5_p1_c17"/>—and spurred her palfrey, and departed<anchor ana="end"/>.
-               </s>
+                  <anchor ana="start" corresp="#M5_p1_c17"/>—and spurred her palfrey, and
+                     departed<anchor ana="end"/>. </s>
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c18"/>Now this was Urganda the Un-known<anchor ana="end"/>.
-               </s>
+                  <anchor ana="start" corresp="#M5_p1_c18"/>Now this was <persName ref="#Urganda">Urganda the Un-known</persName><anchor ana="end"/>. </s>
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c19"/>The other Damsel who remained, then said to him,<anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c19"/>The other Damsel who remained, then said
+                  to him,<anchor ana="end"/>
                   <!--Need xml tag -->
                   <milestone unit="said" ana="start" resp="#Damsel_Denmark"/>
-                  <anchor ana="start" corresp="#M5_p1_c20"/>Sir Knight, I am from a strange land, and, if it please you, will abide with you till the third day, and defer my journey to my mistress<anchor ana="end"/>.
-                  <milestone unit="said" ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c20"/>Sir Knight, I am from a strange land,
+                  and, if it please you, will abide with you till the third day, and defer my
+                  journey to my mistress<anchor ana="end"/>. <milestone unit="said" ana="end"/>
                </s>
                <s>
                   <milestone unit="said" ana="start" resp="#Amadis"/>
-                  <anchor ana="start" corresp="#M5_p1_c21"/>Whence are you? said he<anchor ana="end"/>.
-                  <milestone unit="said" ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c21"/>Whence are you? said he<anchor ana="end"
+                  />. <milestone unit="said" ana="end"/>
                </s>
                <s>
                   <milestone unit="said" ana="start" resp="#Damsel_Denmark"/>
-                  <anchor ana="start" corresp="#M5_p1_c22"/>From Denmark<anchor ana="end"/>.
-                  <milestone unit="said" ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c22"/>From <placeName>Denmark</placeName><anchor ana="end"/>.
+                     <milestone unit="said" ana="end"/>
                </s>
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c23"/>And he knew this was truth,<anchor ana="end"/>
-                  <anchor ana="start" corresp="#M5_p1_c24"/>for he remembered the language of Oriana in her childhood<anchor ana="end"/>.
-               </s>
+                  <anchor ana="start" corresp="#M5_p1_c23"/>And he knew this was truth,<anchor
+                     ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c24"/>for he remembered the language of Oriana
+                  in her childhood<anchor ana="end"/>. </s>
                <s>
                   <anchor ana="start" corresp="#M5_p1_c25"/>Then, said he,<anchor ana="end"/>
                   <milestone unit="said" ana="start" resp="#Amadis"/>
-                  <anchor ana="start" corresp="#M5_p1_c26"/>if ye please, Damsel, to go with me, I will defend ye to my power;<anchor ana="end"/>
-                  <anchor ana="start" corresp="#M5_p1_c27"/>but I pray ye, know ye that other Damsel?<anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c26"/>if ye please, Damsel, to go with me, I
+                  will defend ye to my power;<anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c27"/>but I pray ye, know ye that other
+                     Damsel?<anchor ana="end"/>
                   <milestone unit="said" ana="end"/>
                </s>
                <s>
                   <milestone unit="said" ana="start" resp="#Damsel_Denmark"/>
-                  <anchor ana="start" corresp="#M5_p1_c28"/>Never till this meeting: she told me that lance was for the best Knight in the world; and desired me, after her departure, to tell ye that she bare you great affection, and that her name was Urganda the Unknown<anchor ana="end"/>.
-                  <milestone unit="said" ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c28"/>Never till this meeting: she told me
+                  that lance was for the best Knight in the world; and desired me, after her
+                  departure, to tell ye that she bare you great affection, and that her name was
+                  Urganda the Unknown<anchor ana="end"/>. <milestone unit="said" ana="end"/>
                </s>
                <s>
                   <milestone unit="said" ana="start" resp="#Amadis"/>
-                  <anchor ana="start" corresp="#M5_p1_c29"/>Ah God! quoth he, how unfortunate I am! and I cannot find her against her will<anchor ana="end"/>.
-                  <milestone unit="said" ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c29"/>Ah God! quoth he, how unfortunate I am!
+                  and I cannot find her against her will<anchor ana="end"/>. <milestone unit="said"
+                     ana="end"/>
                </s>
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c30"/>And thus devising they went until the dark evening overtook them. At this time they met a Squire<anchor ana="end"/>,
-               </s>  
+                  <anchor ana="start" corresp="#M5_p1_c30"/>And thus devising they went until the
+                  dark evening overtook them. At this time they met a Squire<anchor ana="end"/>, </s>
                <!--I stopped here milestone 4 - CRO-->
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c31"/>who asked where they were going. Along the road, replied the Child<anchor ana="end"/>.
-               </s>
-              
+                  <anchor ana="start" corresp="#M5_p1_c31"/>who asked where they were going. Along
+                  the road, replied the Child<anchor ana="end"/>. </s>
                <s>
                   <milestone unit="said" ana="start" resp="#anon"/>
-                  <anchor ana="start" corresp="#M5_p1_c32"/>That, quoth he, is true; but, if you mean to have lodging, ye must turn aside from it<anchor ana="end"/>.
-                  <anchor ana="start" corresp="#M5_p1_c33"/>There is no dwelling-place near, except my father's castle<anchor ana="end"/>,
-                  <anchor ana="start" corresp="#M5_p1_c34"/>and there shall ye be well entertained<anchor ana="end"/>.
-                  <milestone unit="said" ana="end"/>
+                  <anchor ana="start" corresp="#M5_p1_c32"/>That, quoth he, is true; but, if you
+                  mean to have lodging, ye must turn aside from it<anchor ana="end"/>. <anchor
+                     ana="start" corresp="#M5_p1_c33"/>There is no dwelling-place near, except my
+                  father's castle<anchor ana="end"/>, <anchor ana="start" corresp="#M5_p1_c34"/>and
+                  there shall ye be well entertained<anchor ana="end"/>. <milestone unit="said"
+                     ana="end"/>
                </s>
-               
                <s>
                   <anchor ana="start" corresp="#M5_p1_c35"/><anchor ana="end"/>
                </s>
-               
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c36"/>And this the Squire did<anchor ana="end"/>,
-                  <anchor ana="start" corresp="#M5_p1_c37"/>because far on was a castle which they could not pass without doing battle<anchor ana="end"/>,
-                  <anchor ana="start" corresp="#M5_p1_c38"/>and he had never seen the combat of Knights Errant<anchor ana="end"/>.
-               </s>
-               
+                  <anchor ana="start" corresp="#M5_p1_c36"/>And this the Squire did<anchor ana="end"
+                  />, <anchor ana="start" corresp="#M5_p1_c37"/>because far on was a castle which
+                  they could not pass without doing battle<anchor ana="end"/>, <anchor ana="start"
+                     corresp="#M5_p1_c38"/>and he had never seen the combat of Knights Errant<anchor
+                     ana="end"/>. </s>
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c39"/>So they were well served that night<anchor ana="end"/>.
-                  <anchor ana="start" corresp="#M5_p1_c40"/><anchor ana="end"/>
-               </s>
-               
-               <s>
-                  <anchor ana="start" corresp="#M5_p1_c41"/>and, on the morrow when they departed<anchor ana="end"/>,
-                  <anchor ana="start" corresp="#M5_p1_c42"/>the Squire said he would bring them again into their way, as far as a castle which they must pass<anchor ana="end"/>.
+                  <anchor ana="start" corresp="#M5_p1_c39"/>So they were well served that
+                     night<anchor ana="end"/>. <anchor ana="start" corresp="#M5_p1_c40"/><anchor
+                     ana="end"/>
                </s>
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c43"/>After riding about three leagues they saw the castle<anchor ana="end"/>.
-                  <anchor ana="start" corresp="#M5_p1_c44"/>and a goodly one it seemed, for before it ran a river<anchor ana="end"/>,
-                  <anchor ana="start" corresp="#M5_p1_c45"/>and it had a drawbridge<anchor ana="end"/>,
-                  <anchor ana="start" corresp="#M5_p1_c46"/>whereon was a fair tower at the end<anchor ana="end"/>.
-               </s>
+                  <anchor ana="start" corresp="#M5_p1_c41"/>and, on the morrow when they
+                     departed<anchor ana="end"/>, <anchor ana="start" corresp="#M5_p1_c42"/>the
+                  Squire said he would bring them again into their way, as far as a castle which
+                  they must pass<anchor ana="end"/>. </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p1_c43"/>After riding about three leagues they
+                  saw the castle<anchor ana="end"/>. <anchor ana="start" corresp="#M5_p1_c44"/>and a
+                  goodly one it seemed, for before it ran a river<anchor ana="end"/>, <anchor
+                     ana="start" corresp="#M5_p1_c45"/>and it had a drawbridge<anchor ana="end"/>,
+                     <anchor ana="start" corresp="#M5_p1_c46"/>whereon was a fair tower at the
+                     end<anchor ana="end"/>. </s>
                <s>
                   <anchor ana="start" corresp="#M5_p1_c47"/><anchor ana="end"/>
                </s>
-               
                <s>
                   <anchor ana="start" corresp="#M5_p1_c48"/><anchor ana="end"/>
                </s>
-               
                <s>
                   <milestone unit="said" ana="start" resp="#Amadis"/>
                   <anchor ana="start" corresp="#M5_p1_c49"/><anchor ana="end"/>
                   <milestone unit="said" ana="end"/>
                </s>
-               
                <s>
                   <milestone unit="said" ana="start" resp="#Amadis"/>
                   <anchor ana="start" corresp="#M5_p1_c50"/><anchor ana="end"/>
                   <milestone unit="said" ana="end"/>
                </s>
-               
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c51"/>The Damsel and the Squires rode first<anchor ana="end"/>.
-               </s>
-               
+                  <anchor ana="start" corresp="#M5_p1_c51"/>The Damsel and the Squires rode
+                     first<anchor ana="end"/>. </s>
                <s>
                   <anchor ana="start" corresp="#M5_p1_c52"/><anchor ana="end"/>
                </s>
-               
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c53"/>but as soon as the Damsel attempted to pass, six fellows armed with cuirasses and headpieces seized her bridle<anchor ana="end"/>,
-               </s>
-               
+                  <anchor ana="start" corresp="#M5_p1_c53"/>but as soon as the Damsel attempted to
+                  pass, six fellows armed with cuirasses and headpieces seized her bridle<anchor
+                     ana="end"/>, </s>
                <s>
                   <anchor ana="start" corresp="#M5_p1_c54"/>
-                  <milestone unit="said" ana="start" resp="#anon"/>and told her to swear or she should die.
-                  <milestone unit="said" ana="end"/>
-                  <milestone unit="said" ana="start" resp="#Damsel_Denmark"/>Swear what?
-                  <milestone unit="said" ana="intStart"/>quoth she<milestone unit="said" ana="intEnd"/>.
-                  <milestone unit="said" ana="end"/>
-                  <milestone unit="said" ana="start" resp="#anon"/>Swear never to show favour to your lover till he promise you to help King Abies against King Perion.<milestone unit="said" ana="end"/>
+                  <milestone unit="said" ana="start" resp="#anon"/>and told her to swear or she
+                  should die. <milestone unit="said" ana="end"/>
+                  <milestone unit="said" ana="start" resp="#Damsel_Denmark"/>Swear what? <milestone
+                     unit="said" ana="intStart"/>quoth she<milestone unit="said" ana="intEnd"/>.
+                     <milestone unit="said" ana="end"/>
+                  <milestone unit="said" ana="start" resp="#anon"/>Swear never to show favour to
+                  your lover till he promise you to help King <persName ref="#Abies">Abies</persName> against King Perion.<milestone
+                     unit="said" ana="end"/>
                   <anchor ana="end"/>
                </s>
-               
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c55"/>With that she cried aloud for help<anchor ana="end"/>,
-               </s>
-               
+                  <anchor ana="start" corresp="#M5_p1_c55"/>With that she cried aloud for
+                     help<anchor ana="end"/>, </s>
                <s>
                   <anchor ana="start" corresp="#M5_p1_c56"/><anchor ana="end"/>
                </s>
-               
                <s>
                   <milestone unit="said" ana="start" resp="#Amadis"/>
                   <anchor ana="start" corresp="#M5_p1_c57"/><anchor ana="end"/>
                   <milestone unit="said" ana="end"/>
                </s>
-               
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c58"/>and the Child of the Sea caught a hatchet from one of the ruffians, and felled him<anchor ana="end"/>.
-               </s>
-               
+                  <anchor ana="start" corresp="#M5_p1_c58"/>and the Child of the Sea caught a
+                  hatchet from one of the ruffians, and felled him<anchor ana="end"/>. </s>
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c59"/>The rest fell upon him; one he sliced to the eyes<anchor ana="end"/>,
-               </s>
-               
+                  <anchor ana="start" corresp="#M5_p1_c59"/>The rest fell upon him; one he sliced to
+                  the eyes<anchor ana="end"/>, </s>
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c60"/>another from the shoulder to the ribs<anchor ana="end"/>.
-               </s>
-               
+                  <anchor ana="start" corresp="#M5_p2_c60"/>another from the shoulder to the
+                     ribs<anchor ana="end"/>. </s>
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c61"/>seeing this, their comrades fled<anchor ana="end"/>.
-               </s>
-               
+                  <anchor ana="start" corresp="#M5_p2_c61"/>seeing this, their comrades fled<anchor
+                     ana="end"/>. </s>
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c62"/><anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c62"/><anchor ana="end"/>
                </s>
-               
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c63"/><anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c63"/><anchor ana="end"/>
                </s>
-               
                <s>
                   <milestone unit="said" ana="start" resp="#Amadis"/>
-                  <anchor ana="start" corresp="#M5_p1_c64"/>Now, Damsel, proceed, quoth he, and evil be to them that encourage such villainy<anchor ana="end"/>.
-                  <milestone unit="said" ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c64"/>Now, Damsel, proceed, quoth he, and evil
+                  be to them that encourage such villainy<anchor ana="end"/>. <milestone unit="said"
+                     ana="end"/>
                </s>
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c65"/>But now as they went on, a great noise was heard in the castle<anchor ana="end"/>,
-               </s>
-               
+                  <anchor ana="start" corresp="#M5_p2_c65"/>But now as they went on, a great noise
+                  was heard in the castle<anchor ana="end"/>, </s>
                <s>
                   <milestone unit="said" ana="start" resp="#Damsel_Denmark"/>
-                  <anchor ana="start" corresp="#M5_p1_c66"/>and the Damsel told him to take his arms<anchor ana="end"/>.
-                  <milestone unit="said" ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c66"/>and the Damsel told him to take his
+                     arms<anchor ana="end"/>. <milestone unit="said" ana="end"/>
                </s>
-               
                <s>
                   <milestone unit="said" ana="start" resp="#Amadis"/>
-                  <anchor ana="start" corresp="#M5_p1_c67"/>Fear not, <milestone unit="said" ana="intStart"/>said he<milestone unit="said" ana="intEnd"/>, where ladies are so evil entreated, there can be no men worth anything<anchor ana="end"/>.
-                  <milestone unit="said" ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c67"/>Fear not, <milestone unit="said"
+                     ana="intStart"/>said he<milestone unit="said" ana="intEnd"/>, where ladies are
+                  so evil entreated, there can be no men worth anything<anchor ana="end"/>.
+                     <milestone unit="said" ana="end"/>
                </s>
-               
                <s>
                   <milestone unit="said" ana="start" resp="#Damsel_Denmark"/>
-                  <anchor ana="start" corresp="#M5_p1_c68"/>Sir, <milestone unit="said" ana="intStart"/>quoth she<milestone unit="said" ana="intEnd"/>, I dare not go on unless you take your arms<anchor ana="end"/>.
-                  <milestone unit="said" ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c68"/>Sir, <milestone unit="said"
+                     ana="intStart"/>quoth she<milestone unit="said" ana="intEnd"/>, I dare not go
+                  on unless you take your arms<anchor ana="end"/>. <milestone unit="said" ana="end"
+                  />
                </s>
-               
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c69"/>So he took them, and proceeded<anchor ana="end"/>,
-               </s>
-               
+                  <anchor ana="start" corresp="#M5_p2_c69"/>So he took them, and proceeded<anchor
+                     ana="end"/>, </s>
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c70"/>through the gate of the castle, where they met a Squire lamenting aloud<anchor ana="end"/>,
-               </s>
-               
+                  <anchor ana="start" corresp="#M5_p2_c70"/>through the gate of the castle, where
+                  they met a Squire lamenting aloud<anchor ana="end"/>, </s>
                <s>
                   <milestone unit="said" ana="start" resp="#anon"/>
-                  <anchor ana="start" corresp="#M5_p1_c71"/>Ah God, they are killing the best Knight in the world for not taking an oath which he cannot keep!<anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c71"/>Ah God, they are killing the best Knight
+                  in the world for not taking an oath which he cannot keep!<anchor ana="end"/>
                   <milestone unit="said" ana="end"/>
                </s>
-               
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c72"/>The Child of the Sea passed him, and saw King Perion beset by two Knights and ten Halberdiers, who had slain his horse, and now assailed him on all sides, crying, Swear or die<anchor ana="end"/>.
+                  <anchor ana="start" corresp="#M5_p2_c72"/>The Child of the Sea passed him, and saw
+                  King Perion beset by two Knights and ten Halberdiers, who had slain his horse, and
+                  now assailed him on all sides, crying, Swear or die<anchor ana="end"/>. </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c73"/>beset by two Knights and ten
+                  Halberdiers, who had slain his horse, and now assailed him on all sides <anchor
+                     ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c74"/>, crying, <milestone unit="said"
+                     resp="#anon" ana="start"/>Swear or die<milestone unit="said" ana="end"/>.
+                     <anchor ana="end"/>
                </s>
-               <!--Stopped here, milestone 5-->
-
-Traitors! quoth the Child, you shall die for him. With that they called to the porter to shut the castle-gate; and half of them, leaving King Perion, fell upon the Knight. But soon had he slain the two Knights, and rode among the Halberdiers, scattering them, till, with the King's help, they were all slain, except some few who got upon the walls. 
-
-But then the Child alighted and followed them, and some in their fear leapt down, two only fled into a chamber, where lay an old Knight, so aged that he could not rise, who cried out, From whom are ye flying, villains? —From a Knight, who hath
-PAGE 56
-               played * the devil in your castle, killed both your   
-               <!--This is how the * is dealt with in other previous TEI's-->
-             <!--  <floatingText>
-                  <body>
-                     <p>
-                        <s>
-                           <anchor ana="start" corresp="#M1_t1_p2_c214_ft1"/>this is Amadis, <note
-                              anchored="true" resp="#Southey">
-                              Este es Amadis sin tiempo, hijo de rey;
-                              <anchor ana="start" corresp="#M1_p1_c215"/>y sin tiempo dezia ella
-                              porque creya que luego seria muerto.<anchor ana="end"/>
-                           </note><anchor ana="end"/> <anchor ana="start" corresp="#M1_t1_p2_c214_ft2"/> son of a King<anchor ana="end"/>
-                        </s>
-                     </p>
-                  </body>
-               </floatingText>-->
-nephews, and all our comrades. The Child of the Sea had followed them, and bade them show him their master or he would slay them; and, when he saw the old man in bed, he blest himself, and said, Thou old wretch! art thou on the very edge of the grave, and dost thou maintain such customs? With these words he made offer to smite off his head. Ah, mercy! quoth the old man. Swear then, said the Knight, that, while thou livest, no more such treason be maintained here. Whereto the old man right gladly took his oath. Now tell me, wherefore hast thou heretofore kept this custom? —For the love of King Abies of Ireland, who is my nephew, and because I could not aid him with my body, I wished to assist him with such Knights Errant as passed this way. False villain! quoth the Child of the Sea. With that he kicked down the bed, and the old man with it, and, commending him to all the devils, he left him, and went down into the court, and took the horse of one of the Knights whom he had slain, and leading it to King Perion, cried,
-PAGE 57
-Mount, Sir! for I little like this place, and those who are in it. They then departed. The Child of the Sea would not take off his helmet, lest the King should know him, and when Perion asked who he was that had succoured him in such need, he persisted in concealing himself, till the Damsel took his helmet off. Then presently Perion knew him, that it was the youth whom he had knighted at the Ladies' request, and embracing him he said, truly I now know you better than before. Sir, quoth the Child, I knew you well, that it was you who gave me the order of knighthood, wherewith, so please it God, I shall serve you in your wars in Gaul. They came at length to a double way, and the Knight asked Perion which way he took. The left, answered the King, for it leadeth to my country. God have you then in his keeping, quoth the Child, for I must take the right. Then said Perion, I pray you remember your promise. So took they leave of each other. The Damsel then said to the Child of the Sea, Sir Knight, I have hitherto kept ye company, because the Damsel who gave you the lance said she brought it for the best knight in the world, and surely I have seen so much that I know it was a truth. Now I will shape my course towards my
-PAGE 58
-Lady. And who is she? Oriana, the daughter of King Lisuarte. But when he heard his Lady named, his heart trembled in such sort that he had nigh fallen from his horse. Gandalin, who saw him totter, ran to him, and he cried, My heart faileth me! The Damsel, thinking some sudden sickness was the cause thereof, would have had him unarmed, but he told her it was needless, and that he was liable to such seizures. They then parted company: the Damsel and the Squire toward the court of Languines, and the Child of the Sea and Gandalin going where fortune guided them. Two days they rode without adventure, and on the third about mid-day arrived in sight of a goodly castle, that belonged to Galpano, the most valiant Knight in those parts, but who followed the service of the wicked enemy, instead of the Lord's, who had endowed him with strength and courage. He had a custom to make all Ladies and Damsels that passed his castle enter in, where forcibly he took his will of them, and made them swear never to take other lovers than him, which, if they refused, he beheaded them, and what Knights came he made combat with his two brethren, whom, if they conquered, he would force the conqueror to
-PAGE 59
-deal with himself, who was the strongest Knight in all that country, and he made them swear to call themselves the conquered by Galpano, else he cut off their heads; and, when they had sworn, he stripped them of all they had, and sent them away afoot.
-END OF CHAPTER 6
-               </p>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c75"/>Traitors! quoth the <persName
+                     ref="#Amadis">Child</persName>, <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c76"/>
+                  <milestone unit="said" resp="#Amadis" ana="start"/>you shall die for him<milestone
+                     unit="said" ana="end"/>. <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c77"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c78"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c79"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c80"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c81"/>With that they called to the porter to
+                  shut the castle-gate <anchor ana="end"/>; <anchor ana="start" corresp="#M5_p2_c82"
+                  />and half of them, leaving King <persName ref="#Perion">Perion</persName>, fell
+                  upon the Knight <anchor ana="end"/>. </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c83"/>But soon had he slain the two Knights,
+                  and rode among the Halberdiers, scattering them, till, with the King's help, they
+                  were all slain, <!--These empty ones signifiy that the Southey translation omitted text from the Spanish version. - CRO -->
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c84"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c85"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c86"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c87"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c88"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c89"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c90"/>except some few who got upon the walls.
+                     <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c91"/>But then the Child alighted and followed
+                  them, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c92"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c93"/>and some in their fear leapt down,
+                     <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c94"/>two only fled into a chamber, <anchor
+                     ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c95"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c96"/>where lay an old Knight, <anchor
+                     ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c97"/>so aged that he could not rise, who
+                  cried out, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c98"/>From whom are ye flying, villains?
+                     <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c99"/>
+                  <seg xml:id="M5_p2_c99.1">—From a Knight, who hath</seg>
+                  <anchor ana="end"/>
+                  
+                  <floatingText xml:id="M5_ft1">
+                     <body>
+                        <!-- This is floating text from the * that Southey uses to describe something in further detail - CRO -->
+                        <p>
+                           <seg xml:id="M5_p2_c99.2">que faze diabluras:</seg>
+                        </p>
+                     </body>
+                  </floatingText>
+                  
+                  <seg xml:id="M5_p2_c99.3">played the devil in your castle, killed both your
+                     nephews, and all our comrades.</seg>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c100"/>The Child of the Sea had followed them,
+                     <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c101"/>and bade them show him their master or
+                  he would slay them; <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c102"/>and, when he saw the old man in bed,
+                     <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c103"/>he blest himself, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c104"/>and said, <milestone unit="said"
+                     resp="#Amadis" ana="start"/>Thou old wretch! art thou on the very edge of the
+                  grave, and dost thou maintain such customs? <milestone unit="said" ana="end"/>
+                  <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c105"/>With these words he made offer to smite
+                  off his head. <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c106"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c107"/>
+                  <milestone unit="said" resp="#anon" ana="start"/>Ah, mercy! <milestone unit="said"
+                     ana="end"/>quoth the old man. <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c108"/>
+                  <milestone unit="said" resp="#Amadis" ana="start"/>Swear then, <milestone
+                     unit="said" ana="end"/>said the Knight, that, while thou livest, no more such
+                  treason be maintained here. <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c109"/>Whereto the old man right gladly took
+                  his oath. <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c110"/>
+                  <milestone unit="said" resp="#Amadis" ana="start"/>Now tell me, wherefore hast
+                  thou heretofore kept this custom? <milestone unit="said" ana="end"/>
+                  <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c111"/>
+                  <milestone unit="said" resp="#anon" ana="start"/>For the love of King Abies of
+                  Ireland, <milestone unit="said" ana="end"/>who is my nephew, and because I could
+                  not aid him with my body, I wished to assist him with such Knights Errant as
+                  passed this way. <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c112"/>
+                  <milestone unit="said" resp="#Amadis" ana="start"/>False villain! <milestone
+                     unit="said" ana="end"/>quoth the Child of the Sea. <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c113"/>With that he kicked down the bed, and
+                  the old man with it, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c114"/>and, commending him to all the devils,
+                  he left him, and went down into the court, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c115"/>and took the horse of one of the
+                  Knights whom he had slain, and leading it to King Perion, cried, <anchor ana="end"
+                  />
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c116"/>
+                  <milestone unit="said" resp="#Amadis" ana="start"/>Mount, Sir! for I little like
+                  this place, and those who are in it. <milestone unit="said" ana="end"/>
+                  <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c117"/>They then departed. <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c118"/>The Child of the Sea would not take off
+                  his helmet, lest the King should know him, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c119"/>and when Perion asked <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c120"/>
+                  <milestone unit="said" resp="#Perion" ana="start"/>who he was that had succoured
+                  him in such need, <milestone unit="said" ana="end"/>
+                  <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p3_c121"/>
+                  <milestone unit="said" resp="#Amadis" ana="start"/>Sir, <milestone unit="said"
+                     ana="end"/>quoth the Child, I knew you well, that it was you who gave me the
+                  order of knighthood, wherewith, so please it God, I shall serve you in your wars
+                  in <placeName>Gaul</placeName>. <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p3_c122"/>and he persisted in concealing himself,
+                     <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c123"/>
+                  <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p3_c124"/>
+                  <milestone unit="said" resp="#Perion" ana="start"/>I pray you remember your
+                  promise. <milestone unit="said" ana="end"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c125"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c126"/>till the Damsel took his helmet off.
+                     <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p3_c127"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c128"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c129"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c130"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c131"/>Then presently Perion knew him, that it
+                  was the youth whom he had knighted at the Ladies' request, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c132"/>and embracing him he said, <anchor
+                     ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p3_c133"/>
+                  <milestone unit="said" resp="#Perion" ana="start"/>truly I now know you better
+                  than before. <milestone unit="said" ana="end"/>
+                  <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p3_c134"/>
+                  <milestone unit="said" resp="#Amadis" ana="start"/>Sir, <milestone unit="said"
+                     ana="end"/>quoth the Child, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c135"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c136"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c137"/>
+                  <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p3_c138"/>They came at length to a double way,
+                     <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c139"/>and the Knight asked Perion which way
+                  he took. <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p3_c140"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c141"/>
+                  <milestone unit="said" resp="#Perion" ana="start"/>The left, <milestone
+                     unit="said" ana="end"/>answered the King, for it leadeth to my country. <anchor
+                     ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p3_c142"/>
+                  <milestone unit="said" resp="#Amadis" ana="start"/>God have you then in his
+                  keeping, <milestone unit="said" ana="end"/>quoth the Child, for I must take the
+                  right. <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p3_c143"/>
+                  <milestone unit="said" resp="#Perion" ana="start"/>Then said Perion, <anchor
+                     ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c144"/>I pray you remember your promise. So
+                  took they leave of each other. <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p3_c145"/>The Damsel then said to the Child of
+                  the Sea, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c146"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c147"/>
+                  <milestone unit="said" resp="#Damsel_Denmark" ana="start"/>Sir Knight, I have
+                  hitherto kept ye company, because the Damsel who gave you the lance said she
+                  brought it for the best knight in the world, and surely I have seen so much that I
+                  know it was a truth. <milestone unit="said" ana="end"/>
+                  <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p3_c148"/>
+                  <milestone unit="said" resp="#Damsel_Denmark" ana="start"/>Now I will shape my
+                  course towards my Lady. <milestone unit="said" ana="end"/>
+                  <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p3_c149"/>
+                  <milestone unit="said" resp="#Amadis" ana="start"/>And who is she? <milestone
+                     unit="said" ana="end"/>
+                  <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p3_c150"/> <persName ref="#Oriana">Oriana</persName>, the daughter of King <persName ref="#Lisuarte">Lisuarte</persName>.
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c151"/> But when he heard his Lady named, his
+                  heart trembled in such sort that he had nigh fallen from his horse. <anchor
+                     ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p3_c152"/> Gandalin, who saw him totter, ran to
+                  him, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c153"/> and he cried, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c154"/>
+                  <milestone unit="said" resp="#Amadis" ana="start"/>My heart faileth me! <milestone
+                     unit="said" ana="end"/>
+                  <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p3_c155"/> The Damsel, thinking some sudden
+                  sickness was the cause thereof, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c156"/> would have had him unarmed, <anchor
+                     ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c157"/> but he told her it was needless, and
+                  that he was liable to such seizures. <anchor ana="end"/>
+               </s>
+               <anchor ana="start" corresp="#M5_p3_c158"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c159"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c160"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c161"/>
+               <anchor ana="end"/>
+               <s>
+                  <anchor ana="start" corresp="#M5_p3_c162"/> They then parted company: the Damsel
+                  and the Squire toward the court of <persName ref="#Languines">Languines</persName>, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p3_c163"/> and the Child of the Sea and Gandalin
+                  going where fortune guided them. <anchor ana="end"/>
+               </s>
+               <!-- Galaor episode: omitted COMPLETELY from the English Chapter 6 text. -->
+               <anchor ana="start" corresp="#M5_p3_c164"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c165"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c166"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c167"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c168"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c169"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c170"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c171"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c172"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c173"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c174"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c175"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c176"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c177"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c178"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c179"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c180"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c181"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c182"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c183"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c184"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c185"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c186"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c187"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c188"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p3_c189"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p4_c190"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p4_c191"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p4_c192"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p4_c193"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p4_c194"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p4_c195"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p4_c196"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p4_c197"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p4_c198"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p4_c199"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p4_c200"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p4_c201"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p4_c202"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p4_c203"/>
+               <anchor ana="end"/>
+               <!-- End of omitted Galaor episode. -->
+               <s>
+                  <anchor ana="start" corresp="#M5_p4_c204"/> Two days they rode without adventure,
+                     <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p4_c205"/> and on the third about mid-day arrived
+                  in sight of a goodly castle, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p4_c206"/> that belonged to <persName ref="#Galpano">Galpano</persName>, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p4_c207"/> the most valiant Knight in those
+                  parts, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p4_c208"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p4_c209"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p4_c210"/>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p4_c211"/> but who followed the service of the
+                  wicked enemy, instead of the Lord's, who had endowed him with strength and
+                  courage. <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p4_c212"/>
+                  <anchor ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p4_c213"/> He had a custom to make all Ladies and
+                  Damsels that passed his castle enter in, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p4_c214"/> where forcibly he took his will of
+                  them, and made them swear never to take other lovers than him, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p4_c215"/> which, if they refused, he beheaded
+                  them, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p4_c216"/> and what Knights came he made combat
+                  with his two brethren, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p4_c217"/> whom, if they conquered, <anchor
+                     ana="end"/>
+                  <anchor ana="start" corresp="#M5_p4_c218"/> he would force the conqueror to deal
+                  with himself, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p4_c219"/> who was the strongest Knight in all
+                  that country, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p4_c220"/> and he made them swear to call
+                  themselves the conquered by Galpano, <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p4_c221"/> else he cut off their heads; <anchor
+                     ana="end"/>
+                  <anchor ana="start" corresp="#M5_p4_c222"/> and, when they had sworn, he stripped
+                  them of all they had, and sent them away afoot. <anchor ana="end"/>
+               </s>
+               <!-- 2026-05-12 cro: The Spanish moral conclusion is not present in the English Chapter 6. -->
+               <anchor ana="start" corresp="#M5_p4_c223"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p4_c224"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p4_c225"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p4_c226"/>
+               <anchor ana="end"/>
+               <anchor ana="start" corresp="#M5_p4_c227"/>
+               <anchor ana="end"/>
+               <!--end of chapter 6 Southery - CRO -->
+            </p>
          </div>
       </body>
    </text>
