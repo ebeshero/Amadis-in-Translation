@@ -166,8 +166,9 @@
                     </cl>
                     <cl xml:id="M5_p1_c22">
                         <!--Here too #Donzella-->
-                        <milestone unit="said" resp="#Damsel_Denmark" ana="start"/>de Denmarcha
-                            <milestone unit="said" ana="intStart"/>dixo la donzella<milestone
+                        <milestone unit="said" resp="#Damsel_Denmark" ana="start"/>de
+                            <placeName>Denmarcha</placeName>
+                        <milestone unit="said" ana="intStart"/>dixo la donzella<milestone
                             unit="said" ana="intEnd"/>
                         <milestone unit="said" ana="end"/>: </cl>
                     <cl xml:id="M5_p1_c23"> y él conosció que dezía verdad en su lenguaje: </cl>
@@ -352,12 +353,23 @@
                     <cl xml:id="M5_p2_c97"> que de allí no se podía levantar y dezía a bozes. </cl>
                     <cl xml:id="M5_p2_c98">
                         <milestone unit="said" resp="#anon" ana="start"/>Villianos malos ante quien
-                            huís<milestone unit="said" ana="end"/>. </cl>
+                            huís<milestone unit="said" ana="end"/>.</cl>
                     <cl xml:id="M5_p2_c99">
-                        <milestone unit="said" resp="#anon" ana="start"/>Ante un cavallero<milestone
-                            unit="said" ana="intStart"/>dixeron ellos<milestone unit="said"
-                            ana="intEnd"/> que faze diabluras: y ha muerto a vuestros sobrinos
-                        ambos: y a todos nuestros compañeros<milestone unit="said" ana="end"/>. </cl>
+                        <milestone unit="said" resp="#anon" ana="start"/>
+                        <seg xml:id="M5_p2_c99.1">Ante un cavallero</seg>
+                        <milestone unit="said" ana="intStart"/>dixeron ellos<milestone unit="said"
+                            ana="intEnd"/>
+                        <floatingText xml:id="M5_ft1">
+                            <body>
+                                <!-- This is floating text from the * that Southey uses to describe something in further detail - CRO -->
+                                <p>
+                                    <seg xml:id="M5_p2_c99.2">que faze diabluras:</seg>
+                                </p>
+                            </body>
+                        </floatingText>
+                        <seg xml:id="M5_p2_c99.3">y ha muerto a vuestros sobrinos ambos: y a todos
+                            nuestros compañeros</seg>
+                        <milestone unit="said" ana="end"/>. </cl>
                     <cl xml:id="M5_p2_c100"> El Donzel dixo a uno dellos. </cl>
                     <cl xml:id="M5_p2_c101">
                         <milestone unit="said" resp="#Amadis" ana="start"/>muéstrame a tu señor si
@@ -414,7 +426,7 @@
                         muchos cavalleros andates: y los amigos de las donzellas que por aquí
                         passassen: que yo soy aquel contra quien de jurar avían<milestone
                             unit="said" ana="end"/>. </cl>
-                    <!--Page 3 starts here--> 
+                    <!--Page 3 starts here-->
                     <cl xml:id="M5_p3_c121">
                         <milestone unit="said" resp="#Amadis" ana="start"/>señor<milestone
                             unit="said" ana="intStart"/>dixo el Donzel del Mar<milestone unit="said"
@@ -450,9 +462,9 @@
                         <milestone unit="said" resp="#Amadis" ana="start"/>Señor<milestone
                             unit="said" ana="intStart"/>dixo él<milestone unit="said" ana="intEnd"
                         />. Yo bien os conocí que me distes honrra de cavallería: lo que si a dios
-                        pluguiere os serviré e vuestra guerra de <placeName>Gaula</placeName>: tanto que otorgado me fuere:
-                        y hasta entonces no quisiera dárosme a conocer<milestone unit="said"
-                            ana="end"/>. </cl>
+                        pluguiere os serviré e vuestra guerra de <placeName>Gaula</placeName>: tanto
+                        que otorgado me fuere: y hasta entonces no quisiera dárosme a
+                            conocer<milestone unit="said" ana="end"/>. </cl>
                     <cl xml:id="M5_p3_c135">
                         <milestone unit="said" resp="#Perion" ana="start"/>Mucho os lo
                             agradezco<milestone unit="said" ana="intStart"/>dixo el rey<milestone
@@ -486,22 +498,22 @@
                         donzella/ </cl>
                     <cl xml:id="M5_p3_c146"> la qual le dixo. </cl>
                     <cl xml:id="M5_p3_c147">
-                        <milestone unit="said" resp="#Damsel_Denmark" ana="start"/>Señor cavallero yo os
-                        aguardé por lo que donzella que la lança os dio me dixo/ que la traía para
-                        el mejor cavallero del mundo/ y tanto he visto que conozco ser
+                        <milestone unit="said" resp="#Damsel_Denmark" ana="start"/>Señor cavallero
+                        yo os aguardé por lo que donzella que la lança os dio me dixo/ que la traía
+                        para el mejor cavallero del mundo/ y tanto he visto que conozco ser
                             verdad<milestone unit="said" ana="end"/>. </cl>
                     <cl xml:id="M5_p3_c148">
-                        <milestone unit="said" resp="#Damsel_Denmark" ana="start"/>Agora quiero tornar a
-                        mi camino por ver aquella mi señora que vos dixe<milestone unit="said"
-                            ana="end"/>. </cl>
+                        <milestone unit="said" resp="#Damsel_Denmark" ana="start"/>Agora quiero
+                        tornar a mi camino por ver aquella mi señora que vos dixe<milestone
+                            unit="said" ana="end"/>. </cl>
                     <cl xml:id="M5_p3_c149">
                         <milestone unit="said" resp="#Amadis" ana="start"/>E quien es ella
                             <milestone unit="said" ana="intStart"/>dixo el Donzel del Mar<milestone
                             unit="said" ana="intEnd"/>.<milestone unit="said" ana="end"/>
                     </cl>
                     <cl xml:id="M5_p3_c150">
-                        <milestone unit="said" resp="#Damsel_Denmark" ana="start"/>Oriana la hija del rey
-                            <persName ref="#Lisuarte">Lisuarte</persName>
+                        <milestone unit="said" resp="#Damsel_Denmark" ana="start"/>Oriana la hija
+                        del rey <persName ref="#Lisuarte">Lisuarte</persName>
                         <milestone unit="said" ana="intStart"/>dixo ella<milestone unit="said"
                             ana="intEnd"/>.<milestone unit="said" ana="end"/>
                     </cl>
@@ -524,7 +536,8 @@
                     <cl xml:id="M5_p3_c158"> El escudero que ya oístes dixo a la donzella. </cl>
                     <cl xml:id="M5_p3_c159">
                         <milestone unit="said" resp="#anon" ana="start"/>Váis a casa del rey
-                            Languines<milestone unit="said" ana="end"/>. </cl>
+                            <persName ref="#Languines">Languines</persName><milestone unit="said"
+                            ana="end"/>. </cl>
                     <cl xml:id="M5_p3_c160">
                         <milestone unit="said" resp="#Damsel_Denmark" ana="start"/>si<milestone
                             unit="said" ana="end"/>. </cl>
@@ -537,7 +550,8 @@
                         vía que allí vinieron: </cl>
                     <cl xml:id="M5_p3_c163"> y él se fue por su camino donde la ventura la guiava. </cl>
                     <cl xml:id="M5_p3_c164"> El actor aquí dexa de hablar del Donzel del Mar y torna
-                        a contar de don Galaor su hermano que el gigante ovo llevado. </cl>
+                        a contar de don <persName ref="#Galaor">Galaor</persName> su hermano que el
+                        gigante ovo llevado. </cl>
                     <cl xml:id="M5_p3_c165"> Don Galaor que con el hermitaño se criava como ya
                         oístes seyendo ya en edad de diez y ocho años hízose vailente de cuerpo y
                         membrudo: </cl>
@@ -549,8 +563,8 @@
                     <cl xml:id="M5_p3_c169"> y rogó mucho al hombre bueno que lo criava que gelo
                         dixesse. </cl>
                     <cl xml:id="M5_p3_c170"> Mas él sabiendo cierto que en siendo cavallero se avía
-                        <!--Need to add a xml id here -cro -->
-                        de combatir con el gigante <persName ref="#Albadan">Albadán</persName>/ </cl>
+                        <!--Need to add a xml id here -cro --> de combatir con el gigante <persName
+                            ref="#Albadan">Albadán</persName>/ </cl>
                     <cl xml:id="M5_p3_c171"> viniéronle las lágrimas a los ojos/ </cl>
                     <cl xml:id="M5_p3_c172"> y díxole. </cl>
                     <cl xml:id="M5_p3_c173">
@@ -620,7 +634,8 @@
                     <cl xml:id="M5_p4_c204"> Anduvo dos días sin aventura fallar: </cl>
                     <cl xml:id="M5_p4_c205"> y al tercero día a la hora de mediodía llegó a vista de
                         un muy hermoso castillo/ </cl>
-                    <cl xml:id="M5_p4_c206"> que era de un cavallero que Galpano avía nombre: </cl>
+                    <cl xml:id="M5_p4_c206"> que era de un cavallero que <persName ref="#Galpano"
+                            >Galpano</persName> avía nombre: </cl>
                     <cl xml:id="M5_p4_c207"> que era el más valiente y el forçado en armas que en
                         todas aquellas partes se fallava. </cl>
                     <cl xml:id="M5_p4_c208"> Assí que mucho dudado y temido de todos era. </cl>

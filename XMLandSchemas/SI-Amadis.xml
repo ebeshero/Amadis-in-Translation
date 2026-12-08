@@ -441,6 +441,14 @@
                   <note resp="#heb">Scottish village where Gandales and his family anchor after
                      rescuing Amadis.</note>
                </place>
+               <place xml:id="Escocia">
+                  <placeName>Escocia</placeName>
+                  <note resp="#cro">Kingdom of Scotland, ruled by King Languines.</note>
+               </place>
+               <place xml:id="Guala">
+                  <placeName>Guala</placeName>
+                  <note resp="#cro">A fictional kingdom or region in the Arthurian world. The main kingdom is Amadis de Guala</note>
+               </place>
                <place xml:id="Sobradisa">
                   <placeName>Sobradisa</placeName>
                   <note>Briolanja's kingdom.</note>

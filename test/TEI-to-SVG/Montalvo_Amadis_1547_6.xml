@@ -1,0 +1,529 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../out/amadis_odd.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../out/amadis_odd.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="../Amadis_RomanNumeralTester.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Amadís de Gaula Volumes I-IV</title>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+
+                <p> We have used the text of the <bibl>1547 <title>Amadís</title> (Sevilla: Jacopo
+                        Cromberberger)</bibl> from which Southey translated. Images of the 1547 are
+                    from the Biblioteca Virtual de Andalucía. This text is very similar to the text
+                    of the first extant <bibl>
+                        <title>Amadís</title>, the 1508 Jorge Coci edition</bibl>, upon which most
+                    modern editions are based. Garci Rodríguez de Montalvo, a regidor or civic
+                    official of the city of Medina del Campo, edited and compiled the version of
+                    Amadís we know today from one or more medieval originals. The medieval material
+                    is concentrated in Books I-III, with occasional asides from the author. Book IV
+                    and the prologues are original to Montalvo. Only one fragment of a medieval
+                    Amadís exists, but the first texts are thought to be based in part on the
+                    Lancelot material in France and likely appeared in Spain in the mid-fourteenth
+                    century. Evidence in the form of character names and references in poetry dates
+                    to the fourteenth century. The primitive or medieval Amadís is now thought to be
+                    Castilian and not Portuguese or French. The attribution to Portuguese knight
+                    Vasco de Lobeira is now known to be apocryphal.<ptr
+                        target=" http://www.bibliotecavirtualdeandalucia.es/catalogo/catalogo_imagenes/imagen_id.cmd?idImagen=5010234"
+                    />
+                </p>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>This digital critical edition seeks to reproduce the reading experience of the
+                        <bibl>1547 <title>Amadís de Gaula</title> (Sevilla: Cromberger)</bibl> with
+                    which Robert Southey worked for his translation in order to facilitate
+                    comparisons. The following modifications have been made to the 1547 print
+                    edition. <list rend="numbered">
+                        <item>We employ the letters <hi>i/e/u/y/j</hi> as in modern Spanish: i/e/u
+                            express vowel sounds and <hi>y/j</hi> express consonants. For example,
+                                <mentioned>reyna</mentioned> in the 1547 has been transcribed as
+                                <mentioned>reina</mentioned> and <mentioned>cauallero</mentioned> as
+                                <mentioned>cavallero</mentioned>. The letter <hi>y</hi> has vocalic
+                            value only at the ends of words, as in <mentioned>muy</mentioned> and
+                                <mentioned>rey</mentioned>, and as the conjunction meaning
+                                <gloss>and</gloss>.</item>
+                        <item>We preserve most of the consonant use of the 1547, including the
+                            alternation of <hi>b/v</hi> and <hi>m/n</hi> before <hi>b/p</hi> as well
+                            as the absence or presence of <hi>h</hi>. We normalize the use of
+                                <hi>qu</hi>.</item>
+                        <item>Doubled consonants, <hi>bb</hi>, <hi>cc</hi>, <hi>ff</hi>, etc. are
+                            resolved as single except where they have phonetic value.</item>
+                        <item>The single <hi>r</hi> and not <hi>rr</hi> has been transcribed after
+                            consonants: <mentioned>honrra</mentioned> becomes
+                                <mentioned>honra</mentioned>. In some cases the <hi>rr</hi> has been
+                            supplied for <hi>r</hi> for phonetic reasons:
+                                <mentioned>tiera</mentioned> becomes
+                            <mentioned>tierra</mentioned>.</item>
+                        <item>We resolve the few abbreviations in the 1547 without alerting the
+                            reader. For example, <mentioned>q̃</mentioned> has been resolved as
+                                <mentioned>que</mentioned> and <mentioned>scta</mentioned> as
+                                <mentioned>sancta</mentioned>. Any ambiguities in abbreviations are
+                            tagged.</item>
+                        <item>We transcribe the tironian sign as <mentioned>y</mentioned>.</item>
+                        <item>We use accentuation according to the norms of modern Spanish in order
+                            to guide the reader’s pronunciation and to disambiguate words.</item>
+                        <item>We use capital and lower-case letters as in modern Spanish in order to
+                            clearly mark proper names and the boundaries of sentence-like
+                            groups.</item>
+                        <item>We normalize the union and separation of words according to modern
+                            Spanish usage.</item>
+                        <item>We preserve the punctuation of the 1547 in order to facilitate
+                            clause-by-clause comparisons with Southey’s translation. We preserve the
+                            1547’s clause-like units (the space between successive punctuation
+                            marks) even though we recognize significant differences from modern
+                            usage. The 1547 uses <hi>. : /</hi> and infrequent <hi>?</hi> as
+                            punctuation, and while sentence-like groups end with a period, the
+                            period <hi>.</hi> is also used within sentence-like groups to introduce
+                            dialogue. The punctuation marks <hi>:</hi> and <hi>/</hi> appear to
+                            freely alternate. We reproduce <hi>. : /</hi> as they appear in the 1547
+                            without modernization. We have not added modern <hi>¿?</hi> to mark
+                            questions. We do not mark dialogue with em dash; rather, for this
+                            digital edition, dialogue, including questions, has been coded in the
+                            milestone element. We do not preserve the <hi>//</hi> that indicates
+                            line breaks in the middle of words. Our goal in these punctuation
+                            decisions is to render structural elements of the text at the sentence
+                            and clause level as Southey would have confronted them in order to
+                            elucidate whether the 1547 structure and punctuation influenced Southey
+                            in his own construction of sentences and clauses, which we observe
+                            differs from standard English use.</item>
+                        <item>Obvious printer errors have been tagged with the sic element.
+                            Corrections are provided based on <bibl>Juan Manuel Cacho Blecua’s
+                                critical edition (Madrid: Cátedra, 1999)</bibl>, which takes into
+                            consideration multiple sixteenth-century editions of <title>Amadís de
+                                Gaula</title> including the <bibl>Sevilla 1526</bibl> on which the
+                                <bibl>Sevilla 1547</bibl> is based.</item>
+                    </list>
+                </p>
+            </editorialDecl>
+        </encodingDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="chapter" xml:id="M6">
+                <head>Capítulo VI <locus from="xiii-r" to="xlv-r"/>
+                </head>
+                <argument>
+                    <p> Cómo el Donzel del Mar se combatió con los peones del cavallero que Galpano
+                        se llamava: y después con su hermanos del señor del castillo y con el mismo
+                        señor. </p>
+                </argument>
+                <p>
+                    <cl xml:id="M6_p1_c1">Pues llegando el <persName ref="#Amadis">Donzel del
+                            Mar</persName> cerca del castillo</cl>
+                    <cl xml:id="M6_p1_c2">vio venir contra él una donzella haziendo muy gran
+                        duelo:</cl>
+                    <cl xml:id="M6_p1_c3">y con ella un escudero y un donzel que la guardavan:</cl>
+                    <cl xml:id="M6_p1_c4">la donzella era muy hermosa:</cl>
+                    <cl xml:id="M6_p1_c5">y de hermosos cabellos:</cl>
+                    <cl xml:id="M6_p1_c6">y ívalos messando.</cl>
+                    <cl xml:id="M6_p1_c7">El <persName ref="#Amadis">Donzel del Mar</persName> le
+                        dixo:</cl>
+                    <cl xml:id="M6_p1_c8">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>amiga que es la causa de
+                        tan grande cuita<milestone unit="said" ana="end"/>: </cl>
+                    <cl xml:id="M6_p1_c9">ay señor dixo ella es tanto el mal que vos lo no puedo
+                        dezir.</cl>
+                    <cl xml:id="M6_p1_c10">Dezídme lo dixo él:</cl>
+                    <cl xml:id="M6_p1_c11">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>y si con derecho vos
+                        puedo remediar hazer lo he<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c12">Señor dixo ella:</cl>
+                    <cl xml:id="M6_p1_c13">
+                        <milestone unit="said" resp="#anon" ana="start"/>yo vengo con madando de mi
+                        señor a un cavallero mançebo de los buenos que agora se saben<milestone
+                            unit="said" ana="end"/>: </cl>
+                    <cl xml:id="M6_p1_c14">y tomáronme allí quatro peones:</cl>
+                    <cl xml:id="M6_p1_c15">y llevándome al castillo fue escarnida de una
+                        traidor:</cl>
+                    <cl xml:id="M6_p1_c16">y sobre todo hízome jurar que no aya otro amigo en tanto
+                        que él biua.</cl>
+                    <cl xml:id="M6_p1_c17">El <persName ref="#Amadis">Donzel</persName> la tomó por
+                        el freno:</cl>
+                    <cl xml:id="M6_p1_c18">y díxole.</cl>
+                    <cl xml:id="M6_p1_c19">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>Venid conmigo: daros de
+                        derecho si puedo<milestone unit="said" ana="end"/>: </cl>
+                    <cl xml:id="M6_p1_c20">y tomándola por la rienda se fue con ella hablando:</cl>
+                    <cl xml:id="M6_p1_c21">diziéndole quién era el cavallero a quien el mandado
+                        llevava.</cl>
+                    <cl xml:id="M6_p1_c22">
+                        <milestone unit="said" resp="#anon" ana="start"/>Saber lo heis dixo ella: si
+                        me vengáis: y dígovos que es él tal que avrá mucha cuita quando mi deshonrra
+                        él supiere<milestone unit="said" ana="end"/>: </cl>
+                    <cl xml:id="M6_p1_c23">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>derecho es<milestone
+                            unit="said" ana="end"/> dixo el <persName ref="#Amadis">Donzel del
+                            Mar</persName>. </cl>
+                    <cl xml:id="M6_p1_c24">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>Malos traidores porque
+                        herzistes mal a esta donzella<milestone unit="said" ana="end"/>: </cl>
+                    <cl xml:id="M6_p1_c25">
+                        <milestone unit="said" resp="#anon" ana="start"/>por quanto no ovimos miedo
+                        dixeron ellos de le vos dar derecho<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c26">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>Agora lo veréis<milestone
+                            unit="said" ana="end"/> dixo él: </cl>
+                    <cl xml:id="M6_p1_c27">y metió mano a la pesada/ y dexóse ir a ellos:</cl>
+                    <cl xml:id="M6_p1_c28">y dio a uno que alçava una hacha para se herir tal
+                        golpe:</cl>
+                    <cl xml:id="M6_p1_c29">que el braço le cortó:</cl>
+                    <cl xml:id="M6_p1_c30">y le echó en tierra.</cl>
+                    <cl xml:id="M6_p1_c31">Él cayó dando bozes</cl>
+                    <cl xml:id="M6_p1_c32">después hirió a otro por las narizes al través</cl>
+                    <cl xml:id="M6_p1_c33">que le cortó hasta las orejas:</cl>
+                    <cl xml:id="M6_p1_c34">quando los dos esto vieron começaram de huir contra un
+                        río por una xara espessa.</cl>
+                    <cl xml:id="M6_p1_c35">Él metió su espada en la vaina:</cl>
+                    <cl xml:id="M6_p1_c36">y tomó la donzella por el freno y dixo</cl>
+                    <cl xml:id="M6_p1_c37">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>Vamos adelante<milestone
+                            unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c38">La donzella le dixo:</cl>
+                    <cl xml:id="M6_p1_c39">
+                        <milestone unit="said" resp="#anon" ana="start"/>aquella cerca aí una puerta
+                        donde vi dos cavalleros aramados<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c40">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>Sea<milestone unit="said"
+                            ana="end"/> dixo él: </cl>
+                    <cl xml:id="M6_p1_c41">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>que verlos
+                            quiero<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c42">entonces dixo:</cl>
+                    <cl xml:id="M6_p1_c43">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>donzella venid emps de
+                        mí: y no temáis<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c44">Y entrando por la puerta del castillo vio un cavallero
+                        aramado ante si que cavalgava en un cavallo:</cl>
+                    <cl xml:id="M6_p1_c45">y salido fuera echaron tras él una puerta colgadiza.</cl>
+                    <cl xml:id="M6_p1_c46">Y el cavallero le dixo con gran sobervía:</cl>
+                    <cl xml:id="M6_p1_c47">
+                        <milestone unit="said" resp="#anon" ana="start"/>venid recebiréis vuestra
+                            deshonrra<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c48">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>dexemos esso<milestone
+                            unit="said" ana="end"/> dixo el Donzel al que saberlo puede: </cl>
+                    <cl xml:id="M6_p1_c49">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>mas pregúntoos si sois el
+                        que hizo fuerça a esta donzella<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c50">
+                        <milestone unit="said" resp="#anon" ana="start"/>Yo<milestone unit="said"
+                            ana="end"/> dixo el cavallero: </cl>
+                    <cl xml:id="M6_p1_c51">
+                        <milestone unit="said" resp="#anon" ana="start"/>mas que lo fuesse que sería
+                        por ende<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c52">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>Vengarla yo si
+                            pudiesse<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c53">
+                        <milestone unit="said" resp="#anon" ana="start"/>pues ver quiero yo como os
+                            combatis<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c54">y dexóse a él ir quanto el cavallo levar lo pudo:</cl>
+                    <cl xml:id="M6_p1_c55">y fallesció de su golpe:</cl>
+                    <cl xml:id="M6_p1_c56">y el <persName ref="#Amadis">Donzel del Mar</persName> lo
+                        hirió con su lança en el escudo tan fuerte mente que ninguna arma que
+                        traxesse le aprovechó</cl>
+                    <cl xml:id="M6_p1_c57">y passóle el hierro a las espaldas</cl>
+                    <cl xml:id="M6_p1_c58">y dio con él muerto en tiera:</cl>
+                    <cl xml:id="M6_p1_c59">sacando la lança del se fue a otro cavallero que contra
+                        él venía diziendo:</cl>
+                    <cl xml:id="M6_p1_c60">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>en mal punto acá
+                            entrastes<milestone unit="said" ana="end"/>: </cl>
+                    <cl xml:id="M6_p1_c61">y el cavallero lo hirió en el escudo que se lo
+                        passó:</cl>
+                    <cl xml:id="M6_p1_c62">mas detúvose el hierro en el arnés que era fuerte:</cl>
+                    <cl xml:id="M6_p1_c63">mas él le hirió de guisa con su lança en el yelmo</cl>
+                    <cl xml:id="M6_p1_c64">y derribóselo de la cabeça:</cl>
+                    <cl xml:id="M6_p1_c65">y el cavallero fue a tierra sin detenencia ninguna:</cl>
+                    <cl xml:id="M6_p1_c66">y como assí se vio començo a dar grandes bozes:</cl>
+                    <cl xml:id="M6_p1_c67">y salieron tres peones armados de una cámara:</cl>
+                    <cl xml:id="M6_p1_c68">
+                        <milestone unit="said" resp="#anon" ana="start"/>matad este
+                            traidor<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c69">ellos le ficieron el cavallo de manera que le derribaron
+                        con él:</cl>
+                    <cl xml:id="M6_p1_c70">mas levantándose muy sañudo de su cavallo que le mataran
+                        fue ferir al cavallero con su lança en la cara:</cl>
+                    <cl xml:id="M6_p1_c71">que el hierro salió entre la oreja y el pescueço</cl>
+                    <cl xml:id="M6_p1_c72">y cayó luego</cl>
+                    <cl xml:id="M6_p1_c73">y tornó a los de pie que le herían</cl>
+                    <cl xml:id="M6_p1_c74">y lo avían llagado en la una espalda:</cl>
+                    <cl xml:id="M6_p1_c75">donde perdía mucha sangre:</cl>
+                    <cl xml:id="M6_p1_c76">mas tanta era su saña que lo no sentía:</cl>
+                    <cl xml:id="M6_p1_c77">y hirió con su espada aquel lo llagara por la
+                        cabeça:</cl>
+                    <cl xml:id="M6_p1_c78">de manera que la oreja le cortó y la faz:</cl>
+                    <cl xml:id="M6_p1_c79">y quanto le alcanço:</cl>
+                    <cl xml:id="M6_p1_c80">y la espada descedió hasta los pechos:</cl>
+                    <cl xml:id="M6_p1_c81">y los otros dos fueron contra el corral diziendo a
+                        grandes bozes.</cl>
+                    <cl xml:id="M6_p1_c82">
+                        <milestone unit="said" resp="#anon" ana="start"/>Venid señor venid: que
+                        todos somos muertos<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c83">El <persName ref="#Amadis">Donzel del Mar</persName>
+                        cavalgó en el cavallo del cavallero que matara:</cl>
+                    <cl xml:id="M6_p1_c84">y fue en pos dellos:</cl>
+                    <cl xml:id="M6_p1_c85">y vio a una puerta un cavallero desarmado que le
+                        dixo</cl>
+                    <cl xml:id="M6_p1_c86">
+                        <milestone unit="said" resp="#anon" ana="start"/>que es esso cavallero:
+                        venistes aquí a me matar mis hombres<milestone unit="said" ana="end"/>: </cl>
+                    <cl xml:id="M6_p1_c87">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>Vine<milestone
+                            unit="said" ana="end"/> dixo él </cl>
+                    <cl xml:id="M6_p1_c88">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>por vengar esta donzella
+                        de la fuerça que aquí le hizieron: si hallaré aquel que gela hizo<milestone
+                            unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c89">La donzella dixo.</cl>
+                    <cl xml:id="M6_p1_c90">
+                        <milestone unit="said" resp="#anon" ana="start"/>Señor esse es por quien yo
+                        soy escarnida<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c91">El <persName ref="#Amadis">Donzel del Mar</persName> le
+                        dixo.</cl>
+                    <cl xml:id="M6_p1_c92">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>Ay cavallero sobervió
+                        lleno de villanía agora comparéis la maldad que hezistes<milestone
+                            unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c93">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>Armadvos luego si no
+                        matarvos he assí desarmado: que con los malos como vos se se devía tener
+                            templança<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c94">Ay señor dixo la donzella</cl>
+                    <cl xml:id="M6_p1_c95">
+                        <milestone unit="said" resp="#anon" ana="start"/>matadle a esse traidor: y
+                        no deis lugar a que mas mal haga que ya todo sería a vuestro cargo<milestone
+                            unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c96">
+                        <milestone unit="said" resp="#anon" ana="start"/>Ay mala<milestone
+                            unit="said" ana="end"/> dixo el cavallo </cl>
+                    <cl xml:id="M6_p1_c97">en punto malo él vos creyó. y con vos vino:</cl>
+                    <cl xml:id="M6_p1_c98">y entrose en un gran palacio:</cl>
+                    <cl xml:id="M6_p1_c99">y dixo.</cl>
+                    <cl xml:id="M6_p1_c100">
+                        <milestone unit="said" resp="#anon" ana="start"/>Vos cavallero atendedme: y
+                        no huyáis: que en ninguna parte me podréis guarecer<milestone unit="said"
+                            ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c101">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>Yo vos digo<milestone
+                            unit="said" ana="end"/> dixo el <persName ref="#Amadis">Donzel del
+                            Mar</persName>
+                    </cl>
+                    <cl xml:id="M6_p1_c102">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>si vos yo de aquel
+                        fuyere. que me no dexéis en ningun lugar de los mas guardados<milestone
+                            unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c103">y no tardó mucho que lo vio venir encima de un cavallo
+                        blanco y él todo armado que le no fallescía nada</cl>
+                    <cl xml:id="M6_p1_c104">y venía diziendo</cl>
+                    <cl xml:id="M6_p1_c105">
+                        <milestone unit="said" resp="#anon" ana="start"/>ay cavallero mal andante:
+                        en mal punto vistes la donzella: que aquí perderéis la cabeça<milestone
+                            unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c106">Quando el <persName ref="#Amadis">Donzel</persName> se
+                        oyó amenazar fue muy sañudo:</cl>
+                    <cl xml:id="M6_p1_c107">y dixo.</cl>
+                    <cl xml:id="M6_p1_c108">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>Agora guarde cada uno la
+                        suya: el que no la amparare piérdala<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c109">entonces le dexaron correr al gran ir de los
+                        cavallos:</cl>
+                    <cl xml:id="M6_p1_c110">y hiriéronse con sus lanças en los escudos que luego
+                        fueron falsados y los arneses assí mismo:</cl>
+                    <cl xml:id="M6_p1_c111">y los fierros metidos por la carne</cl>
+                    <cl xml:id="M6_p1_c112">y juntáronse de los cuerpos y escudos y yelmos uno con
+                        otro tan bravamente:</cl>
+                    <cl xml:id="M6_p1_c113">que ambos fueron a tierra.</cl>
+                    <cl xml:id="M6_p1_c114">Pero tanto le vino bien al <persName ref="#Amadis"
+                            >Donzel</persName> que llevó las riendas en la mano:</cl>
+                    <cl xml:id="M6_p1_c115">y <persName ref="#Galpano">Galpano</persName> se levantó
+                        muy maltrecho:</cl>
+                    <cl xml:id="M6_p1_c116">y metieron mano a sus espadas:</cl>
+                    <cl xml:id="M6_p1_c117">y pusieron los escudos ante sí:</cl>
+                    <cl xml:id="M6_p1_c118">y hiriéronse tan bravo que espanto ponían a los que los
+                        miravan.</cl>
+                    <cl xml:id="M6_p1_c119">De los escudos caían en tierra muchas rajas y de los
+                        arneses muchas pieças</cl>
+                    <cl xml:id="M6_p1_c120">y los yelmos eran abollados y rotos:</cl>
+                    <cl xml:id="M6_p1_c121">assí que la plaça donde lidiavan era tinta de
+                        sangre.</cl>
+                    <cl xml:id="M6_p1_c122"><persName ref="#Galpano">Galpano</persName> que se
+                        sintió de una herida que tenía en la cabeça que la sangre le caía sobre los
+                        ojos se tiró a fuera por los limpiar:</cl>
+                    <cl xml:id="M6_p1_c123">mas el <persName ref="#Amadis">Donzel del Mar</persName>
+                        que muy ligero andava: y con gran ardimiento:</cl>
+                    <cl xml:id="M6_p1_c124">díxole.</cl>
+                    <cl xml:id="M6_p1_c125">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>Que es esso Galpano: Yo
+                        te conviene covardía: no te miembras que te combates por tu cabeça: y si mal
+                        la guardares la pederás<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c126"><persName ref="#Galpano">Galpano</persName> le
+                        dixo.</cl>
+                    <cl xml:id="M6_p1_c127">
+                        <milestone unit="said" resp="#Galpano" ana="start"/>Sufrete un poco: y
+                        folguemos: que tiempo aí para nos combatir<milestone unit="said" ana="end"
+                        />. </cl>
+                    <cl xml:id="M6_p1_c128">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>Esso no ha
+                            menester<milestone unit="said" ana="end"/> dixo el <persName
+                            ref="#Amadis">Donzel</persName>: </cl>
+                    <cl xml:id="M6_p1_c129">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>que yo no me combató
+                        contigo por cortesía: mas por dar emienda a aquella donzella que
+                            deshonraste<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c130">Y fuelo luego ferir tan bravamente por cima del yelmo
+                        que las rodillas ambas le hizo hincar:</cl>
+                    <cl xml:id="M6_p1_c131">y levantóse luego y començóse a defender:</cl>
+                    <cl xml:id="M6_p1_c132">pero de guisa que el Donzel no le traxiesse a toda su
+                        voluntad:</cl>
+                    <cl xml:id="M6_p1_c133">que tanto era ya consado: que a penas la espada podía
+                        tener:</cl>
+                    <cl xml:id="M6_p1_c134">y no entendía sino en se cubrir de su escudo:</cl>
+                    <cl xml:id="M6_p1_c135">el qual en braço le fue a todo cortado que nada del no
+                        le quedó.</cl>
+                    <cl xml:id="M6_p1_c136">Entonces no teniendo remedio comeonçó de huir por la
+                        plaça acá y allá ante la espada del Donzel del Mar que no le dexava
+                        holgar:</cl>
+                    <cl xml:id="M6_p1_c137">y Galpano quiso fuir a la torre: donde avía hombres
+                        suyos:</cl>
+                    <cl xml:id="M6_p1_c138">mas el Donzel del Mar lo alcanço por unas grandas y
+                        tomándole por el yelmo le tiró tan rezio que le fizo caer en tierra
+                        estendido:</cl>
+                    <cl xml:id="M6_p1_c139">y el yelmo le quedó en las manos:</cl>
+                    <cl xml:id="M6_p1_c140">y con la espada le dio tal golpe en el pescueço: que la
+                        cabeça fue del cuerpo aptada:</cl>
+                    <cl xml:id="M6_p1_c141">y dixo a la Donzella.</cl>
+                    <cl xml:id="M6_p1_c142"><milestone unit="said" resp="#Amadis" ana="start"/>De
+                        hoy más podéis aver otro amigo si quisierdes que este a quien jurastes
+                        despachado es<milestone unit="said" ana="end"/>.</cl>
+                    <cl xml:id="M6_p1_c143">Merced a Dios y a vos dixo ella:</cl>
+                    <cl xml:id="M6_p1_c144"><milestone unit="said" resp="#anon" ana="start"/>que lo
+                            matastes<milestone unit="said" ana="end"/>.</cl>
+                    <cl xml:id="M6_p1_c145">Él quisiera subir a la torre:</cl>
+                    <cl xml:id="M6_p1_c146">mas vio alçar el escalera:</cl>
+                    <cl xml:id="M6_p1_c147">y cavalgó en el cavallo de Galpano que muy hermoso
+                        era:</cl>
+                    <cl xml:id="M6_p1_c148">y dixo.</cl>
+                    <cl xml:id="M6_p1_c149"><milestone unit="said" resp="#Amadis" ana="start"
+                        />Vayamos de quí<milestone unit="said" ana="end"/>:</cl>
+                    <cl xml:id="M6_p1_c150">la donzella le dixo.</cl>
+                    <cl xml:id="M6_p1_c151"><milestone unit="said" resp="#anon" ana="start"
+                        />Cavallero yo llevaré la cabeça deste que me deshonró: y darla he a quien
+                        el mandado llevó de nuestra parte<milestone unit="said" ana="end"/>.</cl>
+                    <cl xml:id="M6_p1_c152">No la llevéis dixo él</cl>
+                    <cl xml:id="M6_p1_c153"><milestone unit="said" resp="#Amadis" ana="start"/>que
+                        vos será enojo: mas llevad el yelmo en lugar della<milestone unit="said"
+                            ana="end"/>.</cl>
+                    <cl xml:id="M6_p1_c154">La donzella lo otrogó:</cl>
+                    <cl xml:id="M6_p1_c155">y mandó a su escudero que lo tomasse:</cl>
+                    <cl xml:id="M6_p1_c156">y luego salieron del castillo:</cl>
+                    <cl xml:id="M6_p1_c157">y hallaron la puerta abierta de los que por allí avian
+                        huido.</cl>
+                    <cl xml:id="M6_p1_c158">Pues estando en el camino dixo el Donzel del Mar.</cl>
+                    <cl xml:id="M6_p1_c159"><milestone unit="said" resp="#Amadis" ana="start"
+                        />Dezidme quién es el cavallero a quien el mandado leváis<milestone
+                            unit="said" ana="end"/>.</cl>
+                    <cl xml:id="M6_p1_c160">Sabed dixo ella:</cl>
+                    <cl xml:id="M6_p1_c161"><milestone unit="said" resp="#anon" ana="start"/>que es <!--Need xml id here -->
+                        <persName ref="#Agrajes">Agrajes</persName> hijo del rey de <placeName
+                            ref="#Escocia">Escocia</placeName><milestone unit="said" ana="end"
+                        />.</cl>
+                    <cl xml:id="M6_p1_c162"><milestone unit="said" resp="#Amadis" ana="start"
+                        />Bendito sea dios dixo él: que yo pude tanto que él no recibiesse este
+                        enojo: y dígovos donzella que es el mejor cavallero mancebo que yo agora sé:
+                        y si por él tomastes deshonra él la hará bolver en honrra. Y dezidle que se
+                        le encomienda un su cavallero: el qual en la guerra de <placeName
+                            ref="#Guala">Guala</placeName> hallará si aí él fuere<milestone
+                            unit="said" ana="end"/>.</cl>
+                    <cl xml:id="M6_p1_c163">Aí señor dixo ella:</cl>
+                    <cl xml:id="M6_p1_c164"><milestone unit="said" resp="#anon" ana="start"/>pues lo
+                        amáis tanto ruégoos que me otroguéis un don<milestone unit="said" ana="end"
+                        />.</cl>
+                    <cl xml:id="M6_p1_c165">Él dixo muy de grado.</cl>
+                    <cl xml:id="M6_p1_c166"><milestone unit="said" resp="#Amadis" ana="start"
+                        />Dezidme vuestro nombre<milestone unit="said" ana="end"/>.</cl>
+                    <cl xml:id="M6_p1_c167">Donzella dixo</cl>
+                    <cl xml:id="M6_p1_c168"><milestone unit="said" resp="#Amadis" ana="start"/>mi
+                        nombre no queráis agora saber: y demandad otro don que yo cumplir
+                            pueda<milestone unit="said" ana="end"/>.</cl>
+                    <cl xml:id="M6_p1_c169">De otro don dixo ella</cl>
+                    <cl xml:id="M6_p1_c170"><milestone unit="said" resp="#anon" ana="start"/>no
+                        quiero yo<milestone unit="said" ana="end"/>.</cl>
+                    <cl xml:id="M6_p1_c171">Sí dios me ayude dixo él:</cl>
+                    <cl xml:id="M6_p1_c172"><milestone unit="said" resp="#Amadis" ana="start"/>no
+                        sois en ello cortes: en querer de ningun hombre saber nada contra su
+                            voluntad<milestone unit="said" ana="end"/>.</cl>
+                    <cl xml:id="M6_p1_c173">Todavía dixo ella</cl>
+                    <cl xml:id="M6_p1_c174"><milestone unit="said" resp="#anon" ana="start"/>me lo
+                        dezid si queréis ser quito<milestone unit="said" ana="end"/>.</cl>
+                    <cl xml:id="M6_p1_c175">Quando él esto vio que no podía al hazer dixo.</cl>
+                    <cl xml:id="M6_p1_c176"><milestone unit="said" resp="#Amadis" ana="start"/>A mí
+                        llaman el Donzel del Mar<milestone unit="said" ana="end"/>:</cl>
+                    <cl xml:id="M6_p1_c177">y partiéndose della lo mas presto que pudo entró en su
+                        camino.</cl>
+                    <cl xml:id="M6_p1_c178">La Donzella fue muy gozosa en saber el hombre del
+                        cavallero.</cl>
+                    <cl xml:id="M6_p1_c179">El donzel del Mar iva muy llagado y salíale tanta sangre
+                        que la carrera era tinta della:</cl>
+                    <cl xml:id="M6_p1_c180">y el cavallo que era blanco parecía bermejo por muchos
+                        lugares:</cl>
+                    <cl xml:id="M6_p1_c181">y andando hasta la hora de las bíspras vio una fortaleza
+                        muy hermosa:</cl>
+                    <cl xml:id="M6_p1_c182">y venía contra él un cavallero desarmado:</cl>
+                    <cl xml:id="M6_p1_c183">y como a él llegaó díxole.</cl>
+                    <cl xml:id="M6_p1_c184">
+                        <milestone unit="said" resp="#anon" ana="start"/>Señor onde tomastes estas
+                            llagas<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c185">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>En un castillo que acá
+                            dexo<milestone unit="said" ana="end"/> dixo el Donzel: </cl>
+                    <cl xml:id="M6_p1_c186">
+                        <milestone unit="said" resp="#anon" ana="start"/>y esse cavallo como lo
+                            ovistes<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c187">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>Óvelo por el mío que me
+                            mataron<milestone unit="said" ana="end"/> dixo el Donzel: </cl>
+                    <cl xml:id="M6_p1_c188">
+                        <milestone unit="said" resp="#anon" ana="start"/>y el cavallero cuyo era que
+                        fue del<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c189">
+                        <milestone unit="said" resp="#Amadis" ana="start"/>Ay perdió la
+                            cabeça<milestone unit="said" ana="end"/>. </cl>
+                    <cl xml:id="M6_p1_c190">Entonces decendió del cavallo por le besar el pie:</cl>
+                    <cl xml:id="M6_p1_c191">y el Donzel lo desuvió de la estribera:</cl>
+                    <cl xml:id="M6_p1_c192">y el otro besóle la falda del arnés y dixo.</cl>
+                    <cl xml:id="M6_p1_c193"><milestone unit="said" resp="#anon" ana="start"/>Ay
+                        señor vos seáis muy bien venido que por vos he cobrado toda mi
+                            honrra<milestone unit="said" ana="end"/>.</cl>
+                    <cl xml:id="M6_p1_c194">Sefior cavallero dixo el Donzel:</cl>
+                    <cl xml:id="M6_p1_c195"><milestone unit="said" resp="#Amadis" ana="start"
+                        />sabéis donde me curassen destas llagas<milestone unit="said" ana="end"
+                        />.</cl>
+                    <cl xml:id="M6_p1_c196">Sí sé dixo él</cl>
+                    <cl xml:id="M6_p1_c197"><milestone unit="said" resp="#anon" ana="start"/>que en
+                        esta mi casa vos curara una donzella mi sobrina mejor que otra que en esta
+                        tierra aya<milestone unit="said" ana="end"/>.</cl>
+                    <cl xml:id="M6_p1_c198">Entonces descavalgaron:</cl>
+                    <cl xml:id="M6_p1_c199">y fueron entrar en la torre y el cavallero le dixo.</cl>
+                    <cl xml:id="M6_p1_c200"><milestone unit="said" resp="#anon" ana="start"/>Ay
+                        señor que esse traídor que matastes: me ha tenido año y medio muerto: y
+                        escarnido que no tomé armas: que él me hizo perder mi nombre y jurar que no
+                        me llamasse sino el su vencido: y por vuestra causa soy a mi honra
+                            tornado<milestone unit="said" ana="end"/>.</cl>
+                    <cl xml:id="M6_p1_c201">Allí pusieron al Donzel del Mar en un rico lecho:</cl>
+                    <cl xml:id="M6_p1_c202">donde fue curado de sus llagas por mano de la
+                        donzella:</cl>
+                    <cl xml:id="M6_p1_c203">la qual le dixo que le daría sano tanto que de caminar
+                        se escusasse algunos días:</cl>
+                    <cl xml:id="M6_p1_c204">y él dixo que en todo consejo siguiría.</cl></p>
+            </div>
+        </body>
+    </text>
+</TEI>
