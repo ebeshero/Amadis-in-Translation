@@ -1,0 +1,48 @@
+body {
+    font-family: Georgia, serif;
+    max-width: 850px;
+    margin: 40px auto;
+    line-height: 1.7;
+    background-color: #f5f1e8;
+    color: #292929;
+}
+
+h1 {
+    text-align: center;
+}
+
+.clause {
+    padding: 12px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+}
+.locus-id {
+    color:maroon;
+    font-size:smaller;
+    padding-right:1em;
+}
+.montalvoText {
+     font-weight:500;
+    font-size:larger;
+    padding:1em;
+}
+
+.dialogue {
+    background-color: #e5edf7;
+    border-left: 4px solid #456b99;
+}
+
+.person {
+    font-weight: bold;
+    color: #8b4513;
+}
+
+.argument {
+     border-style: double; 
+     border-color:maroon;
+     padding:1em;
+}
+.unmarked {
+    background-color:#D6D6D6;
+    padding:1em;
+}

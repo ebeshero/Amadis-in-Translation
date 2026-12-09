@@ -25,6 +25,7 @@
       </sourceDesc>
     </fileDesc>
     <revisionDesc>
+      <change who="#ebb" when="2026-12-09">included unicodeProp and charName in gaiji module.</change>
       <change who="#ebb" when="2026-11-01">updated the ODD to current standards. Make collection() function in Schematron rules fire on .xml files to
       ignore the new README files in the Montalvo and Southey directories.</change>
       <change who="#ebb" when="2016-06-14">initiated this ODD</change> 
@@ -59,7 +60,7 @@
         <moduleRef key="header"/>
         <moduleRef key="textstructure" except="div1 div2 div3 div4 div5 div6 div7"/>
         <moduleRef key="analysis" include="cl s"/>
-        <moduleRef key="gaiji" include="charDecl char mapping glyph"/>
+        <moduleRef key="gaiji" include="charDecl char charName unicodeProp mapping glyph"/>
         <moduleRef key="transcr" include="facsimile supplied"></moduleRef>
         <moduleRef key="linking" include="anchor seg"/>
         <moduleRef key="namesdates" include="listPerson person persName forename surname roleName listPlace place placeName geo"/>
