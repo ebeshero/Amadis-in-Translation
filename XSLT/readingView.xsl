@@ -56,7 +56,7 @@
         </section>
     </xsl:template>
     
-    <xsl:template match="p">
+    <xsl:template match="p[not(ancestor::p)] | p[cl]">
         <div class="paragraph">
             <xsl:choose>
                <xsl:when test="cl">
@@ -70,10 +70,15 @@
             </xsl:choose>        
         </div>
     </xsl:template>
+    <xsl:template match="p[ancestor::p][not(cl)]">
+        <span class="nestedP">
+            <xsl:apply-templates/>
+        </span>
+    </xsl:template>
     
     <xsl:template match="cl">
         <!-- ebb: Relocated this from cro's original XSLT  -->
-        <section class="claused">
+        <section>
             <xsl:attribute name="class">
                 <xsl:text>clause</xsl:text>
                 
@@ -87,6 +92,14 @@
             </span>
             
             <span class="montalvoText">
+                <xsl:if test="$Southey//anchor[@ana='start']
+                    [@corresp ! substring-after(., '#')=current()/@xml:id]"> 
+                   
+                   <xsl:attribute name="title">
+                       <xsl:value-of select="$Southey//anchor[@ana='start']
+                           [@corresp ! substring-after(., '#')=current()/@xml:id]/following-sibling::node()[not(name() = 'anchor')][following-sibling::anchor[@ana='end'][1]] ! normalize-space()
+                           => string-join(' ')"/>
+                </xsl:attribute></xsl:if>
                 <xsl:apply-templates/>
             </span>
         </section>
